@@ -1,0 +1,18 @@
+[package]
+name = "app-21-ai-invoice-generator-chaser"
+version = "0.1.0"
+description = "Emerald Ledger AI Invoice Generator and Overdue Chaser"
+authors = ["HSINI MOHAMED <contact@hsini.dev>"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { workspace = true }
+
+[dependencies]
+tauri = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+rusqlite = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
